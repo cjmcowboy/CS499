@@ -1,0 +1,49 @@
+
+<div *ngIf="isLoggedIn()">
+  <button (click)="addTrip()" class="btn btn-info">Add Trip</button>
+</div>
+
+<div class="container mt-3">
+  <h3>Find Your Trip</h3>
+
+  <div class="row mb-3">
+    <div class="col-md-4">
+      <input
+        type="text"
+        class="form-control"
+        placeholder="Search trips..."
+        [(ngModel)]="searchTerm"
+        (input)="applyFilters()">
+    </div>
+
+    <div class="col-md-4">
+      <select
+        class="form-control"
+        [(ngModel)]="selectedResort"
+        (change)="applyFilters()">
+        <option value="">All Resorts</option>
+        <option *ngFor="let resort of getResorts()" [value]="resort">
+          {{ resort }}
+        </option>
+      </select>
+    </div>
+
+    <div class="col-md-4">
+      <select
+        class="form-control"
+        [(ngModel)]="sortBy"
+        (change)="applyFilters()">
+        <option value="name">Sort by Name</option>
+        <option value="price">Sort by Price</option>
+      </select>
+    </div>
+  </div>
+
+  <p *ngIf="message">{{ message }}</p>
+
+  <div class="row">
+    <div *ngFor="let trip of filteredTrips">
+      <app-trip-card [trip]="trip" class="card-deck mt-2"></app-trip-card>
+    </div>
+  </div>
+</div>
