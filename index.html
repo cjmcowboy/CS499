@@ -1,0 +1,167 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>CS 499 ePortfolio | Computer Science</title>
+<style>
+:root {
+  --bg: #f4f6fa;
+  --surface: #ffffff;
+  --text: #202938;
+  --muted: #5c6878;
+  --accent: #2457a6;
+  --border: #dce2ea;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  line-height: 1.65;
+}
+header {
+  background: #172b4d;
+  color: white;
+  padding: 64px 24px;
+  text-align: center;
+}
+header h1 { margin: 0 0 12px; font-size: 2.4rem; }
+header p { margin: 0; color: #d7e2f2; }
+nav {
+  background: white;
+  padding: 14px 20px;
+  text-align: center;
+  border-bottom: 1px solid var(--border);
+}
+nav a {
+  color: var(--accent);
+  text-decoration: none;
+  margin: 0 12px;
+  font-weight: bold;
+}
+main { max-width: 1050px; margin: 36px auto; padding: 0 20px; }
+section { margin-bottom: 38px; }
+h2 { color: #172b4d; margin-bottom: 12px; }
+.intro, .card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 24px;
+}
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 18px;
+}
+.card h3 { margin-top: 0; color: #172b4d; }
+.card p { color: var(--muted); }
+.links a {
+  display: inline-block;
+  margin: 6px 10px 4px 0;
+  color: var(--accent);
+  font-weight: bold;
+  text-decoration: none;
+}
+.links a:hover, nav a:hover { text-decoration: underline; }
+footer {
+  text-align: center;
+  padding: 28px;
+  color: var(--muted);
+  border-top: 1px solid var(--border);
+}
+@media (max-width: 600px) {
+  header h1 { font-size: 1.8rem; }
+  nav a { display: inline-block; margin: 5px 8px; }
+}
+</style>
+</head>
+<body>
+<header>
+  <h1>Computer Science ePortfolio</h1>
+  <p>CS 499 Capstone | Southern New Hampshire University</p>
+</header>
+
+<nav>
+  <a href="#about">About</a>
+  <a href="#milestones">Enhancements</a>
+  <a href="#self-assessment">Self-Assessment</a>
+  <a href="#review">Code Review</a>
+</nav>
+
+<main>
+<section id="about">
+  <h2>About This Portfolio</h2>
+  <div class="intro">
+    <p>This portfolio brings together work completed during my computer science program and my CS 499 capstone. It demonstrates my development in software engineering, algorithms and data structures, and database design through enhancements to the Travlr Getaways application.</p>
+    <p>The project uses an Angular administration interface, an Express API, and a MongoDB database. The capstone enhancements build on the original application while improving its functionality, organization, and data handling.</p>
+  </div>
+</section>
+
+<section id="milestones">
+  <h2>Capstone Enhancements</h2>
+  <div class="cards">
+
+    <article class="card">
+      <h3>Software Design and Engineering</h3>
+      <p>Improved the API controller with input validation, restricted update fields, asynchronous database operations, and more consistent error handling.</p>
+      <div class="links">
+        <a href="Milestone2/CS%20499%20Milestone%20Two_%20Software%20Design%20and%20Engineering%20Enhancement.docx">Narrative</a>
+        <a href="Milestone2/trips-original.js">Original Code</a>
+        <a href="Milestone2/trips-enhanced.js">Enhanced Code</a>
+        <a href="CS499_Milestone2_Artifacts.zip">Download ZIP</a>
+      </div>
+    </article>
+
+    <article class="card">
+      <h3>Algorithms and Data Structures</h3>
+      <p>Enhanced the trip listing interface with trip searching, resort filtering, and sorting by trip name or price.</p>
+      <div class="links">
+        <a href="Milestone3/CS%20499%20Milestone%20Three_%20Algorithms%20and%20Data%20Structures%20Enhancement.docx">Narrative</a>
+        <a href="Milestone3/trip-listing-original.ts">Original TypeScript</a>
+        <a href="Milestone3/trip-listing-enhanced.ts">Enhanced TypeScript</a>
+        <a href="Milestone3/trip-listing-original.html">Original HTML</a>
+        <a href="Milestone3/trip-listing-enhanced.html">Enhanced HTML</a>
+        <a href="CS499_Milestone3_Artifacts.zip">Download ZIP</a>
+      </div>
+    </article>
+
+    <article class="card">
+      <h3>Database Enhancement</h3>
+      <p>Added a compound MongoDB index on resort and start date, then used query execution details to verify that the index was selected.</p>
+      <div class="links">
+        <a href="Milestone4/CS%20499%20Milestone%20Four_%20Database%20Enhancement.docx">Narrative</a>
+        <a href="Milestone4/trips-model-original.js">Original Model</a>
+        <a href="Milestone4/trips-model-enhanced.js">Enhanced Model</a>
+        <a href="CS499_Milestone4_Artifacts.zip">Download ZIP</a>
+      </div>
+    </article>
+
+  </div>
+</section>
+
+<section id="self-assessment">
+  <h2>Professional Self-Assessment</h2>
+  <div class="intro">
+    <p>This reflection discusses my growth throughout the computer science program, including my experience with software development, problem solving, databases, security, and communication.</p>
+    <div class="links">
+      <a href="CS499_Professional_Self_Assessment.docx">Read or Download Self-Assessment</a>
+    </div>
+  </div>
+</section>
+
+<section id="review">
+  <h2>Code Review</h2>
+  <div class="intro">
+    <p>The code review introduces the original Travlr Getaways application, discusses areas for improvement, and explains the enhancements planned for the capstone.</p>
+    <p>The code review video will be added here.</p>
+  </div>
+</section>
+</main>
+
+<footer>
+  CS 499 Capstone ePortfolio
+</footer>
+</body>
+</html>
